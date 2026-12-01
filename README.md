@@ -278,4 +278,4 @@ The details panel, the Format dropdown and the *Copy GUID as* menu pick it up au
 | The .exe shows the default icon in Explorer | Windows caches icons. Rename the .exe or restart Explorer. |
 | The app was flagged by antivirus | Rebuild with `--onedir --noupx`, or run from source. |
 
-*Created using [Claude](https://claude.ai)*
+*Created with [Claude](https://claude.ai)*
